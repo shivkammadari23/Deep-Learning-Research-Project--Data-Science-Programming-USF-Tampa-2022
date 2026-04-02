@@ -10,8 +10,8 @@ To run this project locally, ensure you have Python 3.8+ installed. It is recomm
 1. Clone the repository
 
 Bash:
-git clone https://github.com/YOUR_USERNAME/Pneumonia-InceptionV3-GradCAM.git
-cd Pneumonia-InceptionV3-GradCAM
+git clone https://github.com/shivkammadari23/Deep-Learning--Data-Science-Programming-USF-Tampa-2022.git
+cd Deep-Learning--Data-Science-Programming-USF-Tampa-2022
 
 2. Install Dependencies
 
