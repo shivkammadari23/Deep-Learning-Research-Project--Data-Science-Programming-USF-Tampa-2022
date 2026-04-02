@@ -4,7 +4,7 @@
 Pneumonia Detection via InceptionV3 & Grad-CAM
 
 This repository contains a PyTorch-based deep learning pipeline for the binary classification of Pneumonia from chest X-ray images, featuring Gradient-weighted Class Activation Mapping (Grad-CAM) for model interpretability.
-🛠️ Requirements & Installation
+Requirements & Installation
 
 To run this project locally, ensure you have Python 3.8+ installed. It is recommended to use a virtual environment or Google Colab.
 1. Clone the repository
@@ -20,18 +20,20 @@ pip install torch torchvision torchaudio
 pip install grad-cam matplotlib seaborn scikit-learn tqdm pillow
 
 3. Data Setup
-This project uses the Chest X-Ray Images (Pneumonia) dataset retrieved from Kaggle. 
 
-   Place your kaggle.json in the root directory.
+This project uses the Chest X-Ray Images (Pneumonia) dataset retrieved from original source https://nihcc.app.box.com/v/ChestXray-NIHCC
+by Dr. Ronald M. Summers, M.D., Ph.D., a senior investigator at the NIH Clinical Center, released the dataset of over 112,000 frontal-view X-ray images to provide a hospital-scale database for AI training. 
 
-   The notebook handles the automated download and extraction of the dataset into the /content/kaggle/ directory.
+   Step 1: Place your kaggle.json in the root directory.
 
- Execution Flow
+   Step 2: The notebook handles the automated download and extraction of the dataset into the /content/kaggle/ directory.
 
-   Data Loading: Scripts to download and partition the data into Training, Validation, and Test sets.
+4. Execution Flow
 
-   Model Training: Implementation of a pre-trained InceptionV3 model, modified for binary classification with auxiliary logit support.
+   Step 1: Data Loading: Scripts to download and partition the data into Training, Validation, and Test sets.
 
-   Evaluation: Generation of a Confusion Matrix and ROC-AUC curve to assess diagnostic accuracy.
+   Step 2: Model Training: Implementation of a pre-trained InceptionV3 model, modified for binary classification with auxiliary logit support.
 
-   Explainability: Execution of the Grad-CAM algorithm to visualize the lung regions used by the model for its predictions.
+   Step 3: Evaluation: Generation of a Confusion Matrix and ROC-AUC curve to assess diagnostic accuracy.
+
+   Step 4: Explainability: Execution of the Grad-CAM algorithm to visualize the lung regions used by the model for its predictions.
